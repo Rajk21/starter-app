@@ -1,2 +1,3 @@
 # starter-app
-this is my first git repo
+This is my first git repo
+Let's Start Building
